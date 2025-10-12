@@ -1,8 +1,8 @@
-#  DreamDesk - Job Portal Application
+# 🎯 DreamDesk - Job Portal Application
 
 A full-stack MERN job portal enabling recruiters to post jobs and job seekers to browse and apply to opportunities with role-based authentication.
 
-##  Features
+## 🚀 Features
 
 - **Role-Based Access Control**: Separate interfaces for Job Seekers and Recruiters
 - **JWT Authentication**: Secure login and registration
@@ -11,7 +11,7 @@ A full-stack MERN job portal enabling recruiters to post jobs and job seekers to
 - **Responsive Design**: Mobile-friendly UI with Tailwind CSS
 - **Real-time Updates**: Dynamic job browsing and application tracking
 
-##  Tech Stack
+## 🛠️ Tech Stack
 
 **Frontend:**
 - React.js
@@ -27,7 +27,7 @@ A full-stack MERN job portal enabling recruiters to post jobs and job seekers to
 - JWT Authentication
 - bcryptjs
 
-##  Installation
+## 📦 Installation
 
 ### Prerequisites
 - Node.js (v14+)
@@ -62,6 +62,5 @@ Password: password123
 
 📝 License
 MIT License
-
 
 
