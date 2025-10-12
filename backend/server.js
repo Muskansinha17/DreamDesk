@@ -8,10 +8,7 @@ dotenv.config();
 const app = express();
 
 // Middleware
-app.use(cors({
-  origin: '*', // Allow all origins for now
-  credentials: true
-}));
+app.use(cors());
 app.use(express.json());
 
 // MongoDB Connection
