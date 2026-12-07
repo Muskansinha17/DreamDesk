@@ -26,7 +26,7 @@ const applicationRoutes = require('./routes/applications');
 
 // Use Routes
 app.use('/api/auth', authRoutes);
-app.use('/api/jobs', jobRoutes);
+app.use('/api/jobs', JobRoutes);
 app.use('/api/applications', applicationRoutes);
 
 // Test Route
