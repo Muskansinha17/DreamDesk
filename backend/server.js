@@ -21,7 +21,7 @@ mongoose.connect(process.env.MONGODB_URI, {
 
 // Import Routes
 const authRoutes = require('./routes/auth');
-const jobRoutes = require('./routes/jobs');
+const JobRoutes = require('./routes/Jobs');
 const applicationRoutes = require('./routes/applications');
 
 // Use Routes
